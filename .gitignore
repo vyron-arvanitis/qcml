@@ -13,6 +13,8 @@ __pycache__/
 # Ignore README markdown
 README.md
 
+# ignore emanuelle notebook
+qrc_classification_emanuele.ipynb
 
 # Distribution / packaging
 .Python
