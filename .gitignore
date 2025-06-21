@@ -14,7 +14,7 @@ AI Lab 2 - QCML.zip
 # C extensions
 *.so
 
-
+report_*
 report.*
 
 # Ignore README markdown
